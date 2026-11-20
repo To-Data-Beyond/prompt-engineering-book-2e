@@ -93,15 +93,7 @@ locally; they are in `notebooks/`.
 | 15 | Security, Cost, and Latency | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/youssefHosni/prompt-engineering-book-2e/blob/main/notebooks/ch15_security_cost.ipynb) |
 | 16 | Building an End-to-End System | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/youssefHosni/prompt-engineering-book-2e/blob/main/notebooks/ch16_end_to_end.ipynb) |
 
-<p align="center">
-  <img src="covers/back-cover.png" alt="Back cover: what is inside the book" width="560">
-</p>
 
-<p align="center">
-  <a href="https://youssefhosni.gumroad.com/l/xsmguv">
-    <img src="https://img.shields.io/badge/Get%20the%20book-Gumroad-FF90E8?style=for-the-badge&logoColor=black" alt="Get the book on Gumroad">
-  </a>
-</p>
 
 Chapters 10 to 12 are about files and directories rather than API calls, so they
 ship as a tree to copy rather than a notebook. See
