@@ -26,6 +26,8 @@
 > [Prompt-Engineering-for-Instruction-Tuned-LLM](https://github.com/youssefHosni/Prompt-Engineering-for-Instruction-Tuned-LLM).
 > Its examples target `gpt-3.5-turbo` and no longer run.
 
+> **More at [To Data & Beyond](https://todatabeyond.com)**: [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses) on AI, LLMs and data science from the author of this repository. This book has its own page there: [Prompt Engineering 2.0: Agents, Skills, and Loops](https://todatabeyond.com/books/prompt-engineering-2-agents-skills-and-loops).
+
 Every number printed in the book came from a live API call. This repository is
 those calls. You can re-run any of them, and `outputs/` holds what the book
 recorded so you can see whether your run agrees.
