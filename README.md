@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://youssefhosni.gumroad.com/l/xsmguv">
-    <img src="https://img.shields.io/badge/Get%20the%20book-Gumroad-FF90E8?style=for-the-badge&logoColor=black" alt="Get the book on Gumroad">
+  <a href="https://todatabeyond.com/books/prompt-engineering-2-agents-skills-and-loops">
+    <img src="https://img.shields.io/badge/Get%20the%20book-To%20Data%20%26%20Beyond-134DA0?style=for-the-badge" alt="Get the book on To Data & Beyond">
   </a>
 </p>
 
